@@ -59,7 +59,7 @@ body {
   width: 176px; height: 176px; object-fit: cover; border-radius: 50%;
   border: 3px solid var(--accent); box-shadow: 0 12px 32px rgba(56, 189, 248, 0.22);
 }
-.founder-pill {
+.role-pill {
   font-size: 0.8rem; font-family: "JetBrains Mono", monospace; font-weight: 600;
   color: var(--accent); background: var(--accent-soft); border: 1px solid var(--border);
   padding: 0.3rem 0.75rem; border-radius: 999px;
